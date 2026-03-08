@@ -1,0 +1,23 @@
+#!/bin/bash
+
+set -x
+set -o errexit
+set -o nounset
+set -o pipefail
+
+# at some point will need to use `csvquote -u` to undo the substitutions on the strings, like for the song names which often have commas in them, but the track ids should be fine without this
+mapfile -t urls < <(csvquote "$1" | awk -F ',' 'NR > 1 { sub(/^spotify:track:/, "https://api.song.link/v1-alpha.1/links?platform=spotify\&type=song\&id=", $1); print $1; }')
+
+echo "urls length: ${#urls[@]}"
+
+yt_ids=()
+
+TIMESTAMP="$(sleepenh 0 || true)"
+for i in "${urls[@]}"; do
+  echo "$i"
+  yt_ids+=($(curl -f -X GET "$i" | jq -r ".linksByPlatform.youtube.url" | sed -E "s#.*v=##"))
+  TIMESTAMP="$(sleepenh $TIMESTAMP 6 || true)" 
+done
+
+printf -v yt_ids_formatted '%s,' "${yt_ids[@]}"
+echo "https://www.youtube.com/watch_videos?video_ids=${yt_ids_formatted}"

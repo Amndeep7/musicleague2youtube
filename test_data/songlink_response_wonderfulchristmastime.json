@@ -1,0 +1,248 @@
+{
+  "entityUniqueId": "SPOTIFY_SONG::0qwEcvMqkPP8J1PEg5631W",
+  "userCountry": "US",
+  "pageUrl": "https://song.link/s/0qwEcvMqkPP8J1PEg5631W",
+  "entitiesByUniqueId": {
+    "AMAZON_SONG::B095XG6W3Q": {
+      "id": "B095XG6W3Q",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/31q1tKwN1oS._AA500.jpg",
+      "thumbnailWidth": 500,
+      "thumbnailHeight": 500,
+      "apiProvider": "amazon",
+      "platforms": [
+        "amazonMusic",
+        "amazonStore"
+      ]
+    },
+    "AUDIOMACK_SONG::13860853": {
+      "id": "13860853",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://assets.audiomack.com/tuxedo-official/97d56e78aa4a6daf0244e0238f9bd3849625ff95d44bc6cfc4cf46a1f9d86cd2.jpeg?width=500&height=500&max=true",
+      "thumbnailWidth": 500,
+      "thumbnailHeight": 500,
+      "apiProvider": "audiomack",
+      "platforms": [
+        "audiomack"
+      ]
+    },
+    "ANGHAMI_SONG::60717945": {
+      "id": "60717945",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://artwork.anghcdn.co/cover/104487656/320",
+      "thumbnailWidth": 1024,
+      "thumbnailHeight": 1024,
+      "apiProvider": "anghami",
+      "platforms": [
+        "anghami"
+      ]
+    },
+    "DEEZER_SONG::445934202": {
+      "id": "445934202",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://cdns-images.dzcdn.net/images/cover/9a0a6e2876fb5224b580fa72fea75a45/500x500-000000-80-0-0.jpg",
+      "thumbnailWidth": 500,
+      "thumbnailHeight": 500,
+      "apiProvider": "deezer",
+      "platforms": [
+        "deezer"
+      ]
+    },
+    "ITUNES_SONG::950879723": {
+      "id": "950879723",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/d5/ca/14/d5ca1406-a5a3-c506-c502-385e475bfffd/TuxedoChristmas.jpg/512x512bb.jpg",
+      "thumbnailWidth": 512,
+      "thumbnailHeight": 512,
+      "apiProvider": "itunes",
+      "platforms": [
+        "appleMusic",
+        "itunes"
+      ]
+    },
+    "NAPSTER_SONG::tra.172380417": {
+      "id": "tra.172380417",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo (R&B)",
+      "thumbnailUrl": "https://direct.rhapsody.com/imageserver/images/alb.172380416/385x385.jpeg",
+      "thumbnailWidth": 385,
+      "thumbnailHeight": 385,
+      "apiProvider": "napster",
+      "platforms": [
+        "napster"
+      ]
+    },
+    "PANDORA_SONG::TR:11185936": {
+      "id": "TR:11185936",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://content-images.p-cdn.com/images/54/48/89/8a/29d646f0ad2144d15f0ea563/_500W_500H.jpg",
+      "thumbnailWidth": 500,
+      "thumbnailHeight": 500,
+      "apiProvider": "pandora",
+      "platforms": [
+        "pandora"
+      ]
+    },
+    "SOUNDCLOUD_SONG::180147991": {
+      "id": "180147991",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://i1.sndcdn.com/artworks-000099348173-ok2c4y-t500x500.jpg",
+      "thumbnailWidth": 500,
+      "thumbnailHeight": 500,
+      "apiProvider": "soundcloud",
+      "platforms": [
+        "soundcloud"
+      ]
+    },
+    "SPOTIFY_SONG::0qwEcvMqkPP8J1PEg5631W": {
+      "id": "0qwEcvMqkPP8J1PEg5631W",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://i.scdn.co/image/ab67616d0000b27320ff2e274b2caf4786dadb72",
+      "thumbnailWidth": 640,
+      "thumbnailHeight": 640,
+      "apiProvider": "spotify",
+      "platforms": [
+        "spotify"
+      ]
+    },
+    "TIDAL_SONG::185780503": {
+      "id": "185780503",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://resources.tidal.com/images/5bebae3e/03c0/465c/991f/d1999abe9d20/640x640.jpg",
+      "thumbnailWidth": 640,
+      "thumbnailHeight": 640,
+      "apiProvider": "tidal",
+      "platforms": [
+        "tidal"
+      ]
+    },
+    "YANDEX_SONG::21227601": {
+      "id": "21227601",
+      "type": "song",
+      "title": "Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://avatars.yandex.net/get-music-content/33216/ebe62fe6.a.2427071-1/600x600",
+      "thumbnailWidth": 600,
+      "thumbnailHeight": 600,
+      "apiProvider": "yandex",
+      "platforms": [
+        "yandex"
+      ]
+    },
+    "YOUTUBE_VIDEO::SKTmEVF1Qqc": {
+      "id": "SKTmEVF1Qqc",
+      "type": "song",
+      "title": "Tuxedo - Wonderful Christmastime",
+      "artistName": "Tuxedo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SKTmEVF1Qqc/hqdefault.jpg",
+      "thumbnailWidth": 480,
+      "thumbnailHeight": 360,
+      "apiProvider": "youtube",
+      "platforms": [
+        "youtube",
+        "youtubeMusic"
+      ]
+    }
+  },
+  "linksByPlatform": {
+    "amazonMusic": {
+      "country": "US",
+      "url": "https://music.amazon.com/albums/B095XF2PBM?trackAsin=B095XG6W3Q",
+      "entityUniqueId": "AMAZON_SONG::B095XG6W3Q"
+    },
+    "amazonStore": {
+      "country": "US",
+      "url": "https://amazon.com/dp/B095XG6W3Q",
+      "entityUniqueId": "AMAZON_SONG::B095XG6W3Q"
+    },
+    "audiomack": {
+      "country": "US",
+      "url": "https://audiomack.com/song/tuxedo-official/wonderful-christmastime",
+      "entityUniqueId": "AUDIOMACK_SONG::13860853"
+    },
+    "anghami": {
+      "country": "US",
+      "url": "https://play.anghami.com/song/60717945?refer=linktree",
+      "entityUniqueId": "ANGHAMI_SONG::60717945"
+    },
+    "deezer": {
+      "country": "US",
+      "url": "https://www.deezer.com/track/445934202",
+      "entityUniqueId": "DEEZER_SONG::445934202"
+    },
+    "appleMusic": {
+      "country": "US",
+      "url": "https://geo.music.apple.com/us/album/_/950879719?i=950879723&mt=1&app=music&ls=1&at=1000lHKX&ct=api_http&itscg=30200&itsct=odsl_m",
+      "nativeAppUriMobile": "music://itunes.apple.com/us/album/_/950879719?i=950879723&mt=1&app=music&ls=1&at=1000lHKX&ct=api_uri_m&itscg=30200&itsct=odsl_m",
+      "nativeAppUriDesktop": "itmss://itunes.apple.com/us/album/_/950879719?i=950879723&mt=1&app=music&ls=1&at=1000lHKX&ct=api_uri_d&itscg=30200&itsct=odsl_m",
+      "entityUniqueId": "ITUNES_SONG::950879723"
+    },
+    "itunes": {
+      "country": "US",
+      "url": "https://geo.music.apple.com/us/album/_/950879719?i=950879723&mt=1&app=itunes&ls=1&at=1000lHKX&ct=api_http&itscg=30200&itsct=odsl_m",
+      "nativeAppUriMobile": "itmss://itunes.apple.com/us/album/_/950879719?i=950879723&mt=1&app=itunes&ls=1&at=1000lHKX&ct=api_uri_m&itscg=30200&itsct=odsl_m",
+      "nativeAppUriDesktop": "itmss://itunes.apple.com/us/album/_/950879719?i=950879723&mt=1&app=itunes&ls=1&at=1000lHKX&ct=api_uri_d&itscg=30200&itsct=odsl_m",
+      "entityUniqueId": "ITUNES_SONG::950879723"
+    },
+    "napster": {
+      "country": "US",
+      "url": "https://play.napster.com/track/tra.172380417",
+      "entityUniqueId": "NAPSTER_SONG::tra.172380417"
+    },
+    "pandora": {
+      "country": "US",
+      "url": "https://www.pandora.com/TR:11185936",
+      "entityUniqueId": "PANDORA_SONG::TR:11185936"
+    },
+    "soundcloud": {
+      "country": "US",
+      "url": "https://soundcloud.com/tuxedofunk/wonderful-christmastime?utm_medium=api&utm_campaign=social_sharing&utm_source=id_314547",
+      "entityUniqueId": "SOUNDCLOUD_SONG::180147991"
+    },
+    "tidal": {
+      "country": "US",
+      "url": "https://listen.tidal.com/track/185780503",
+      "entityUniqueId": "TIDAL_SONG::185780503"
+    },
+    "yandex": {
+      "country": "RU",
+      "url": "https://music.yandex.ru/track/21227601",
+      "entityUniqueId": "YANDEX_SONG::21227601"
+    },
+    "youtube": {
+      "country": "US",
+      "url": "https://www.youtube.com/watch?v=SKTmEVF1Qqc",
+      "entityUniqueId": "YOUTUBE_VIDEO::SKTmEVF1Qqc"
+    },
+    "youtubeMusic": {
+      "country": "US",
+      "url": "https://music.youtube.com/watch?v=SKTmEVF1Qqc",
+      "entityUniqueId": "YOUTUBE_VIDEO::SKTmEVF1Qqc"
+    },
+    "spotify": {
+      "country": "US",
+      "url": "https://open.spotify.com/track/0qwEcvMqkPP8J1PEg5631W",
+      "nativeAppUriDesktop": "spotify:track:0qwEcvMqkPP8J1PEg5631W",
+      "entityUniqueId": "SPOTIFY_SONG::0qwEcvMqkPP8J1PEg5631W"
+    }
+  }
+}
